@@ -1,13 +1,1 @@
-{
-  "response": [
-    {
-      "datetime": 1798285664,
-      "filename": "lineage-20.0-20261226-UNOFFICIAL-star2lte.zip",
-      "id": "15bcfadb9e04166cece6ae328400853af3fe93f76fae8075f4de93aa6bdce700",
-      "romtype": "UNOFFICIAL",
-      "size": 859324961,
-      "url": "https://github.com/vasiukmichail-droid/s9plus-ota/releases/download/ota-1798285664/lineage-20.0-20261226-UNOFFICIAL-star2lte.zip",
-      "version": "20.0"
-    }
-  ]
-}
+{"response":[{"datetime":1798288493,"filename":"lineage-20.0-20261226-UNOFFICIAL-star2lte.zip","id":"5dbbd19b63626dbdd70092eb169f25327a1ce33cf65080a92850e0541e2aa6dc","romtype":"UNOFFICIAL","size":859212675,"url":"https://github.com/vasiukmichail-droid/s9plus-ota/releases/download/ota-1798288493/lineage-20.0-20261226-UNOFFICIAL-star2lte.zip","version":"20.0"}]}
